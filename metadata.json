@@ -1,0 +1,6 @@
+{
+  "name": "Ganesha Sadan – A Welcoming Stay",
+  "description": "A comfortable, peaceful stay for families and pilgrims at Ganesha Sadan. Explore rooms, house guidelines, FAQs, and enquire directly on WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
